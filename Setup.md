@@ -18,6 +18,10 @@ to do so, run `postgraph config smtp setup --address "0.0.0.0:25"`.
 if you want to use a differnt port, the same command can be used, simply change the port number in the address.
 
 
+
+Note: **NEVER** make PostGraph accessible over the internet! PostGraph should only be reachable from a trusted private network!
+
+
 ## Configure TLS
 
 if you want to use TLS, you'll need to provide a certificate and private key in PEM format.

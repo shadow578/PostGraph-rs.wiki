@@ -5,6 +5,9 @@ limit the SMTP server's listen address (set with `postgraph config smtp setup --
 if *only* applications on the same machine need to access the service, consider binding to the loopback interface only (e.g. "127.0.0.1:25").
 
 
+**NEVER** make PostGraph accessible over the internet!
+
+
 ## Configure TLS
 
 you should consider configuring TLS for the service, especially if it is accessed over the network.
